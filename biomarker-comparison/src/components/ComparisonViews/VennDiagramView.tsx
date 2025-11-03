@@ -411,19 +411,19 @@ function TwoWayVenn({
       <div className="space-y-2 text-sm">
         <div className="flex items-center gap-2">
           <div className="w-4 h-4 bg-blue-200 border border-blue-400 rounded-full"></div>
-          <span>
+          <span className="text-black">
             {company1.name} only: <strong>{unique1}</strong>
           </span>
         </div>
         <div className="flex items-center gap-2">
           <div className="w-4 h-4 bg-green-200 border border-green-400 rounded-full"></div>
-          <span>
+          <span className="text-black">
             Both companies: <strong>{overlap}</strong>
           </span>
         </div>
         <div className="flex items-center gap-2">
           <div className="w-4 h-4 bg-blue-200 border border-blue-400 rounded-full"></div>
-          <span>
+          <span className="text-black">
             {company2.name} only: <strong>{unique2}</strong>
           </span>
         </div>
