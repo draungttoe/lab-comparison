@@ -1,0 +1,145 @@
+{
+  "biomarkers": [
+    {
+      "id": "hba1c",
+      "name": "HbA1c",
+      "category": "metabolic-health",
+      "shortDescription": "Hemoglobin A1c measures average blood sugar levels over the past 2-3 months.",
+      "fullDescription": "HbA1c (Hemoglobin A1c) is a blood test that reflects your average blood glucose levels over the past 2-3 months. It measures the percentage of hemoglobin (the protein in red blood cells that carries oxygen) that is coated with sugar. This test is commonly used to diagnose and monitor diabetes, as it provides a long-term view of blood sugar control that is not affected by short-term fluctuations.",
+      "normalRange": "Less than 5.7% (normal), 5.7-6.4% (prediabetes), 6.5% or higher (diabetes)",
+      "abnormalIndications": "Elevated levels may indicate diabetes, prediabetes, or poor blood sugar control. Low levels are rare but may indicate conditions affecting red blood cells.",
+      "relatedConditions": ["Type 2 Diabetes", "Prediabetes", "Metabolic Syndrome"]
+    },
+    {
+      "id": "glucose",
+      "name": "Glucose (Fasting)",
+      "category": "metabolic-health",
+      "shortDescription": "Fasting blood glucose measures blood sugar levels after an overnight fast.",
+      "fullDescription": "Fasting blood glucose measures the amount of sugar (glucose) in your blood after not eating for at least 8 hours. This test helps detect diabetes and prediabetes. Glucose is your body's primary source of energy, and insulin helps cells absorb glucose from the blood.",
+      "normalRange": "Less than 100 mg/dL (normal), 100-125 mg/dL (prediabetes), 126 mg/dL or higher (diabetes)",
+      "abnormalIndications": "High levels may indicate diabetes or prediabetes. Very low levels (hypoglycemia) can cause dizziness, confusion, and in severe cases, loss of consciousness.",
+      "relatedConditions": ["Type 2 Diabetes", "Prediabetes", "Hypoglycemia"]
+    },
+    {
+      "id": "ldl-cholesterol",
+      "name": "LDL Cholesterol",
+      "category": "heart-vascular-health",
+      "shortDescription": "LDL cholesterol is often called 'bad cholesterol' because high levels can lead to plaque buildup in arteries.",
+      "fullDescription": "LDL (Low-Density Lipoprotein) cholesterol is often referred to as 'bad cholesterol' because it can build up in the walls of your arteries, forming plaques that narrow and harden arteries (atherosclerosis). This increases the risk of heart attack, stroke, and peripheral artery disease. LDL cholesterol carries cholesterol to tissues throughout the body.",
+      "normalRange": "Less than 100 mg/dL (optimal), 100-129 mg/dL (near optimal), 130-159 mg/dL (borderline high), 160-189 mg/dL (high), 190 mg/dL or higher (very high)",
+      "abnormalIndications": "Elevated LDL cholesterol increases cardiovascular disease risk. Very low levels are rare and may be associated with other health conditions.",
+      "relatedConditions": ["Coronary Artery Disease", "Atherosclerosis", "Heart Disease"]
+    },
+    {
+      "id": "hdl-cholesterol",
+      "name": "HDL Cholesterol",
+      "category": "heart-vascular-health",
+      "shortDescription": "HDL cholesterol is often called 'good cholesterol' because it helps remove other forms of cholesterol from your bloodstream.",
+      "fullDescription": "HDL (High-Density Lipoprotein) cholesterol is often called 'good cholesterol' because it helps remove LDL cholesterol from your arteries and transports it back to the liver, where it can be broken down and eliminated. Higher levels of HDL cholesterol are associated with a lower risk of heart disease.",
+      "normalRange": "60 mg/dL or higher (optimal), 40-59 mg/dL (acceptable), Less than 40 mg/dL (low - increased risk)",
+      "abnormalIndications": "Low HDL cholesterol increases cardiovascular risk. Very high levels may be protective but can sometimes indicate underlying conditions.",
+      "relatedConditions": ["Cardiovascular Disease", "Metabolic Syndrome"]
+    },
+    {
+      "id": "apob",
+      "name": "ApoB",
+      "category": "heart-vascular-health",
+      "shortDescription": "Apolipoprotein B measures the number of atherogenic particles in your blood, providing a better predictor of cardiovascular risk than LDL alone.",
+      "fullDescription": "Apolipoprotein B (ApoB) is a protein found on LDL, VLDL, and other atherogenic lipoproteins. Since each particle contains one ApoB molecule, measuring ApoB gives you a count of all potentially harmful cholesterol particles, not just the amount of cholesterol. This makes ApoB a more accurate predictor of cardiovascular risk than LDL cholesterol alone, especially for people with metabolic syndrome or diabetes.",
+      "normalRange": "Less than 90 mg/dL (optimal), 90-120 mg/dL (borderline high), Greater than 120 mg/dL (high risk)",
+      "abnormalIndications": "Elevated ApoB indicates increased cardiovascular risk, even if LDL cholesterol appears normal. It's particularly useful in assessing risk for people with small, dense LDL particles.",
+      "relatedConditions": ["Cardiovascular Disease", "Metabolic Syndrome", "Type 2 Diabetes"]
+    },
+    {
+      "id": "vitamin-d",
+      "name": "Vitamin D (25-OH)",
+      "category": "vitamins-minerals",
+      "shortDescription": "Vitamin D is essential for bone health, immune function, and may play a role in preventing various diseases.",
+      "fullDescription": "Vitamin D (25-hydroxyvitamin D) is a fat-soluble vitamin that your body produces when exposed to sunlight. It's also found in some foods and supplements. Vitamin D is crucial for calcium absorption, bone health, immune function, and may help reduce the risk of certain cancers, autoimmune diseases, and cardiovascular conditions. Deficiency is common, especially in regions with limited sunlight.",
+      "normalRange": "30-100 ng/mL (adequate), 20-29 ng/mL (insufficient), Less than 20 ng/mL (deficient), Greater than 100 ng/mL (potentially toxic)",
+      "abnormalIndications": "Low levels can lead to bone disorders like osteoporosis and rickets, weakened immune function, and increased infection risk. Very high levels can cause toxicity with symptoms like nausea, kidney stones, and calcium buildup.",
+      "relatedConditions": ["Osteoporosis", "Rickets", "Autoimmune Disorders"]
+    },
+    {
+      "id": "vitamin-b12",
+      "name": "Vitamin B12",
+      "category": "vitamins-minerals",
+      "shortDescription": "Vitamin B12 is essential for nerve function, red blood cell formation, and DNA synthesis.",
+      "fullDescription": "Vitamin B12 (cobalamin) is a water-soluble vitamin necessary for proper nerve function, red blood cell formation, and DNA synthesis. It's primarily found in animal products, so vegetarians and vegans are at higher risk of deficiency. B12 deficiency can cause anemia, neurological problems, and cognitive issues.",
+      "normalRange": "200-900 pg/mL (normal), 150-200 pg/mL (borderline), Less than 150 pg/mL (deficient)",
+      "abnormalIndications": "Deficiency can cause pernicious anemia, neuropathy, memory problems, and fatigue. High levels are rare but may occur with supplementation.",
+      "relatedConditions": ["Pernicious Anemia", "Neuropathy", "Megaloblastic Anemia"]
+    },
+    {
+      "id": "tsh",
+      "name": "TSH",
+      "category": "thyroid-function",
+      "shortDescription": "Thyroid-stimulating hormone regulates thyroid function and is used to screen for thyroid disorders.",
+      "fullDescription": "TSH (Thyroid-Stimulating Hormone) is produced by the pituitary gland and regulates the thyroid gland's production of thyroid hormones (T3 and T4). TSH levels respond inversely to thyroid hormone levels - when thyroid hormones are low, TSH rises to stimulate production, and vice versa. This test is the primary screening tool for thyroid disorders.",
+      "normalRange": "0.4-4.0 mIU/L (normal range), though optimal may be 0.5-2.5 mIU/L",
+      "abnormalIndications": "High TSH (hypothyroidism) can cause fatigue, weight gain, depression, and cold intolerance. Low TSH (hyperthyroidism) can cause anxiety, weight loss, rapid heartbeat, and heat intolerance.",
+      "relatedConditions": ["Hypothyroidism", "Hyperthyroidism", "Hashimoto's Thyroiditis", "Graves' Disease"]
+    },
+    {
+      "id": "cortisol",
+      "name": "Cortisol",
+      "category": "hormones",
+      "shortDescription": "Cortisol is a stress hormone that regulates metabolism, immune function, and the body's response to stress.",
+      "fullDescription": "Cortisol is a steroid hormone produced by the adrenal glands that plays a crucial role in the body's stress response, metabolism, immune function, and circadian rhythm. Cortisol levels naturally fluctuate throughout the day, peaking in the morning and declining by evening. Chronic stress, sleep disorders, and certain medical conditions can disrupt this pattern.",
+      "normalRange": "Morning (8 AM): 10-20 mcg/dL, Afternoon (4 PM): 3-10 mcg/dL, Evening (10 PM): Less than 5 mcg/dL",
+      "abnormalIndications": "High levels (Cushing's syndrome) can cause weight gain, high blood pressure, and weakened immune function. Low levels (Addison's disease) can cause fatigue, low blood pressure, and salt cravings.",
+      "relatedConditions": ["Cushing's Syndrome", "Addison's Disease", "Chronic Stress", "Adrenal Fatigue"]
+    },
+    {
+      "id": "testosterone",
+      "name": "Testosterone (Total)",
+      "category": "hormones",
+      "shortDescription": "Testosterone is the primary male sex hormone, important for muscle mass, bone density, libido, and energy levels.",
+      "fullDescription": "Testosterone is the primary androgen (male sex hormone) produced mainly in the testes in men and ovaries in women (in smaller amounts). It's essential for muscle mass, bone density, red blood cell production, libido, mood, and energy. Levels naturally decline with age. Low testosterone (hypogonadism) can significantly impact quality of life.",
+      "normalRange": "Men: 300-1000 ng/dL (varies by age and lab), Women: 15-70 ng/dL",
+      "abnormalIndications": "Low levels in men can cause fatigue, depression, low libido, muscle loss, and reduced bone density. High levels may indicate tumors or steroid use. In women, high levels may indicate PCOS or other conditions.",
+      "relatedConditions": ["Hypogonadism", "PCOS", "Low Libido", "Erectile Dysfunction"]
+    },
+    {
+      "id": "crp",
+      "name": "C-Reactive Protein (CRP)",
+      "category": "inflammation-markers",
+      "shortDescription": "CRP measures inflammation in the body and is associated with increased cardiovascular risk.",
+      "fullDescription": "C-Reactive Protein (CRP) is produced by the liver in response to inflammation. High-sensitivity CRP (hs-CRP) specifically measures low levels of inflammation that may not cause symptoms but are associated with increased cardiovascular disease risk. Chronic low-grade inflammation is linked to atherosclerosis, heart disease, diabetes, and autoimmune conditions.",
+      "normalRange": "Less than 1.0 mg/L (low risk), 1.0-3.0 mg/L (average risk), Greater than 3.0 mg/L (high risk)",
+      "abnormalIndications": "Elevated levels indicate inflammation, which may be from infections, injuries, autoimmune diseases, or cardiovascular disease. Very high levels may indicate acute infection or illness.",
+      "relatedConditions": ["Cardiovascular Disease", "Rheumatoid Arthritis", "Inflammatory Bowel Disease", "Atherosclerosis"]
+    },
+    {
+      "id": "creatinine",
+      "name": "Creatinine",
+      "category": "kidney-health",
+      "shortDescription": "Creatinine is a waste product filtered by the kidneys and is used to assess kidney function.",
+      "fullDescription": "Creatinine is a waste product produced by muscle metabolism and filtered out of the blood by the kidneys. Blood creatinine levels are used to estimate kidney function - when kidneys aren't working properly, creatinine builds up in the blood. The test is commonly used with eGFR (estimated glomerular filtration rate) to assess kidney health.",
+      "normalRange": "Men: 0.7-1.3 mg/dL, Women: 0.6-1.1 mg/dL (varies by lab and muscle mass)",
+      "abnormalIndications": "High levels indicate impaired kidney function, which can be caused by kidney disease, dehydration, or medications. Low levels may indicate reduced muscle mass.",
+      "relatedConditions": ["Chronic Kidney Disease", "Acute Kidney Injury", "Kidney Failure"]
+    },
+    {
+      "id": "alt",
+      "name": "ALT (Alanine Aminotransferase)",
+      "category": "liver-health",
+      "shortDescription": "ALT is a liver enzyme that, when elevated, indicates liver damage or inflammation.",
+      "fullDescription": "ALT (Alanine Aminotransferase) is an enzyme primarily found in the liver. When liver cells are damaged, ALT is released into the bloodstream, making it a sensitive marker for liver injury. Elevated ALT levels can indicate various liver conditions, from fatty liver disease to hepatitis to liver damage from medications or alcohol.",
+      "normalRange": "Men: 7-56 U/L, Women: 7-35 U/L (varies by lab)",
+      "abnormalIndications": "Elevated levels indicate liver damage or inflammation. Common causes include non-alcoholic fatty liver disease (NAFLD), viral hepatitis, alcohol use, medications, or toxins. Very high levels may indicate acute liver injury.",
+      "relatedConditions": ["Non-Alcoholic Fatty Liver Disease", "Hepatitis", "Liver Cirrhosis", "Liver Damage"]
+    },
+    {
+      "id": "hemoglobin",
+      "name": "Hemoglobin",
+      "category": "blood-health",
+      "shortDescription": "Hemoglobin is the protein in red blood cells that carries oxygen throughout the body.",
+      "fullDescription": "Hemoglobin is an iron-containing protein in red blood cells that binds to oxygen in the lungs and carries it to tissues throughout the body. It also helps transport carbon dioxide back to the lungs. Hemoglobin levels are a key indicator of anemia and overall blood health. Low levels can indicate iron deficiency, bleeding, or other conditions affecting red blood cell production.",
+      "normalRange": "Men: 13.5-17.5 g/dL, Women: 12.0-15.5 g/dL",
+      "abnormalIndications": "Low levels (anemia) can cause fatigue, weakness, shortness of breath, and pale skin. High levels (polycythemia) may indicate dehydration, lung disease, or bone marrow disorders.",
+      "relatedConditions": ["Anemia", "Iron Deficiency", "Polycythemia"]
+    }
+  ]
+}
+

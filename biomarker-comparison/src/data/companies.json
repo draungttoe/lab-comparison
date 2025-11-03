@@ -1,0 +1,77 @@
+{
+  "companies": [
+    {
+      "id": "function-health",
+      "name": "Function Health",
+      "logo": "https://via.placeholder.com/150x75?text=Function+Health",
+      "pricing": "$499/year",
+      "collectionMethod": "Blood draw at Quest",
+      "turnaroundTime": "7-10 days",
+      "website": "https://www.functionhealth.com",
+      "biomarkers": [
+        "hba1c",
+        "glucose",
+        "ldl-cholesterol",
+        "hdl-cholesterol",
+        "apob",
+        "vitamin-d",
+        "vitamin-b12",
+        "tsh",
+        "cortisol",
+        "testosterone",
+        "crp",
+        "creatinine",
+        "alt",
+        "hemoglobin"
+      ]
+    },
+    {
+      "id": "superpower",
+      "name": "Superpower",
+      "logo": "https://via.placeholder.com/150x75?text=Superpower",
+      "pricing": "$399/year",
+      "collectionMethod": "At-home finger prick",
+      "turnaroundTime": "5-7 days",
+      "website": "https://www.superpower.com",
+      "biomarkers": [
+        "hba1c",
+        "glucose",
+        "ldl-cholesterol",
+        "hdl-cholesterol",
+        "vitamin-d",
+        "vitamin-b12",
+        "tsh",
+        "cortisol",
+        "testosterone",
+        "crp",
+        "creatinine",
+        "hemoglobin"
+      ]
+    },
+    {
+      "id": "mito-health",
+      "name": "Mito Health",
+      "logo": "https://via.placeholder.com/150x75?text=Mito+Health",
+      "pricing": "$599/year",
+      "collectionMethod": "Mobile phlebotomy",
+      "turnaroundTime": "10-14 days",
+      "website": "https://www.mitohealth.com",
+      "biomarkers": [
+        "hba1c",
+        "glucose",
+        "ldl-cholesterol",
+        "hdl-cholesterol",
+        "apob",
+        "vitamin-d",
+        "vitamin-b12",
+        "tsh",
+        "cortisol",
+        "testosterone",
+        "crp",
+        "creatinine",
+        "alt",
+        "hemoglobin"
+      ]
+    }
+  ]
+}

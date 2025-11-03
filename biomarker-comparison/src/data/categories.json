@@ -1,0 +1,103 @@
+{
+  "categories": [
+    {
+      "id": "heart-vascular-health",
+      "name": "Heart & Vascular Health",
+      "description": "Biomarkers related to cardiovascular health including lipid panels, cardiac markers, and blood pressure indicators.",
+      "icon": "heart",
+      "order": 1
+    },
+    {
+      "id": "liver-health",
+      "name": "Liver Health",
+      "description": "Biomarkers that assess liver function, including liver enzymes and function tests.",
+      "icon": "liver",
+      "order": 2
+    },
+    {
+      "id": "kidney-health",
+      "name": "Kidney Health",
+      "description": "Biomarkers that evaluate kidney function, including creatinine, eGFR, and other kidney function markers.",
+      "icon": "kidney",
+      "order": 3
+    },
+    {
+      "id": "metabolic-health",
+      "name": "Metabolic Health",
+      "description": "Biomarkers related to glucose metabolism, insulin sensitivity, and diabetes including glucose, HbA1c, and insulin markers.",
+      "icon": "metabolism",
+      "order": 4
+    },
+    {
+      "id": "hormones",
+      "name": "Hormones",
+      "description": "Hormone panels including sex hormones, cortisol, and other endocrine system markers.",
+      "icon": "hormones",
+      "order": 5
+    },
+    {
+      "id": "vitamins-minerals",
+      "name": "Vitamins & Minerals",
+      "description": "Essential vitamins and minerals including vitamin D, B12, iron, magnesium, and other micronutrients.",
+      "icon": "vitamins",
+      "order": 6
+    },
+    {
+      "id": "immune-function",
+      "name": "Immune Function",
+      "description": "Biomarkers that assess immune system health including white blood cell counts and immune markers.",
+      "icon": "immune",
+      "order": 7
+    },
+    {
+      "id": "thyroid-function",
+      "name": "Thyroid Function",
+      "description": "Thyroid hormone levels including TSH, T3, T4, and thyroid antibodies to assess thyroid health.",
+      "icon": "thyroid",
+      "order": 8
+    },
+    {
+      "id": "inflammation-markers",
+      "name": "Inflammation Markers",
+      "description": "Biomarkers that indicate inflammation in the body including CRP, ESR, and inflammatory cytokines.",
+      "icon": "inflammation",
+      "order": 9
+    },
+    {
+      "id": "blood-health",
+      "name": "Blood Health",
+      "description": "Complete blood count components, hemoglobin levels, platelets, and other blood cell markers.",
+      "icon": "blood",
+      "order": 10
+    },
+    {
+      "id": "bone-health",
+      "name": "Bone Health",
+      "description": "Biomarkers related to bone density and health including calcium, vitamin D, and bone density markers.",
+      "icon": "bone",
+      "order": 11
+    },
+    {
+      "id": "digestive-health",
+      "name": "Digestive Health",
+      "description": "Digestive enzymes and gut health markers that assess digestive system function.",
+      "icon": "digestive",
+      "order": 12
+    },
+    {
+      "id": "cancer-screening",
+      "name": "Cancer Screening",
+      "description": "Tumor markers and other biomarkers used for cancer screening when included in test panels.",
+      "icon": "cancer-screening",
+      "order": 13
+    },
+    {
+      "id": "other-advanced",
+      "name": "Other/Advanced",
+      "description": "Advanced biomarkers and specialized tests that don't fit into other standard categories.",
+      "icon": "advanced",
+      "order": 14
+    }
+  ]
+}
+

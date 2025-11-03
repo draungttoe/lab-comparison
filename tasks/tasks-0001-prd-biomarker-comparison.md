@@ -1,0 +1,208 @@
+# Task List: Biomarker Comparison Platform
+
+Based on PRD: `0001-prd-biomarker-comparison.md`
+
+## Relevant Files
+
+- `package.json` - Project dependencies and scripts configuration
+- `tsconfig.json` - TypeScript configuration
+- `tailwind.config.js` - Tailwind CSS configuration for styling
+- `vite.config.ts` or `next.config.js` - Build tool configuration (depending on framework choice)
+- `src/types/data.ts` - TypeScript interfaces/types for companies, biomarkers, categories
+- `src/data/biomarkers.json` - JSON data file containing biomarker information
+- `src/data/companies.json` - JSON data file containing company information
+- `src/data/categories.json` - JSON data file containing health category definitions
+- `src/utils/dataLoader.ts` - Utility functions for loading and parsing JSON data
+- `src/utils/dataLoader.test.ts` - Unit tests for data loading utilities
+- `src/utils/dataValidation.ts` - Utility functions for validating data structure and handling missing fields
+- `src/utils/dataValidation.test.ts` - Unit tests for data validation
+- `src/context/ComparisonContext.tsx` - React context for managing comparison state (selected companies, view mode)
+- `src/context/ComparisonContext.test.tsx` - Unit tests for comparison context
+- `src/components/CompanySelection/CompanySelection.tsx` - Main company selection component
+- `src/components/CompanySelection/CompanyCard.tsx` - Individual company card/button component
+- `src/components/CompanySelection/CompanySelection.test.tsx` - Unit tests for company selection
+- `src/components/ComparisonViews/ComparisonViewContainer.tsx` - Container component for switching between views
+- `src/components/ComparisonViews/CategoryBreakdownView.tsx` - Category breakdown accordion view (default view)
+- `src/components/ComparisonViews/CategoryBreakdownView.test.tsx` - Unit tests for category breakdown view
+- `src/components/ComparisonViews/TableView.tsx` - Side-by-side table comparison view
+- `src/components/ComparisonViews/TableView.test.tsx` - Unit tests for table view
+- `src/components/ComparisonViews/VennDiagramView.tsx` - Venn diagram visualization view
+- `src/components/ComparisonViews/VennDiagramView.test.tsx` - Unit tests for Venn diagram view
+- `src/components/ComparisonViews/ViewToggle.tsx` - Component for switching between view modes (tabs/toggle buttons)
+- `src/components/Biomarker/BiomarkerRow.tsx` - Component for displaying individual biomarker with company indicators
+- `src/components/Biomarker/CategorySection.tsx` - Component for category sections with summary stats
+- `src/components/Search/SearchBar.tsx` - Search input component with real-time filtering
+- `src/components/Search/SearchBar.test.tsx` - Unit tests for search functionality
+- `src/utils/searchUtils.ts` - Fuzzy matching search utility functions
+- `src/utils/searchUtils.test.ts` - Unit tests for search utilities
+- `src/components/Tooltip/BiomarkerTooltip.tsx` - Tooltip component for biomarker education
+- `src/components/Tooltip/TooltipProvider.tsx` - Context/provider for managing tooltip state
+- `src/components/Tooltip/BiomarkerTooltip.test.tsx` - Unit tests for tooltip component
+- `src/components/CompanyInfo/CompanyInfoPanel.tsx` - Component displaying company metadata (pricing, collection method, etc.)
+- `src/components/Layout/Header.tsx` - Application header/navigation
+- `src/components/Layout/Footer.tsx` - Application footer
+- `src/App.tsx` - Main application component
+- `src/App.test.tsx` - Unit tests for main app component
+- `src/index.tsx` - Application entry point
+- `src/styles/globals.css` - Global CSS styles and Tailwind imports
+- `src/styles/theme.ts` - Theme configuration (colors for categories, etc.)
+- `src/utils/errorHandling.ts` - Error handling utilities and fallback functions
+- `src/utils/errorHandling.test.ts` - Unit tests for error handling
+- `.eslintrc.json` - ESLint configuration
+- `.gitignore` - Git ignore file
+- `README.md` - Project documentation
+
+### Notes
+
+- Unit tests should typically be placed alongside the code files they are testing (e.g., `MyComponent.tsx` and `MyComponent.test.tsx` in the same directory).
+- Use `npx jest [optional/path/to/test/file]` to run tests. Running without a path executes all tests found by the Jest configuration.
+- For React components, consider using React Testing Library for component testing.
+- For fuzzy matching, consider using a library like `fuse.js` or `fuzzy-search`, or implement a lightweight custom solution.
+- The project structure assumes a standard React application setup (either Create React App, Vite, or Next.js).
+
+## Tasks
+
+- [ ] 1.0 Project Setup and Data Infrastructure
+  - [ ] 1.1 Initialize React application using Create React App, Vite, or Next.js with TypeScript template
+  - [ ] 1.2 Install and configure Tailwind CSS for styling
+  - [ ] 1.3 Create TypeScript type definitions for data structures (Company, Biomarker, Category interfaces in `src/types/data.ts`)
+  - [ ] 1.4 Create JSON data file structure for companies (`src/data/companies.json`) with initial 3 companies (Function Health, Superpower, Mito Health) - use placeholder/mock data initially
+  - [ ] 1.5 Create JSON data file structure for biomarkers (`src/data/biomarkers.json`) - use placeholder/mock data initially
+  - [ ] 1.6 Create JSON data file structure for categories (`src/data/categories.json`) with all 14 health categories defined
+  - [ ] 1.7 Create data loader utility (`src/utils/dataLoader.ts`) to load and parse JSON files
+  - [ ] 1.8 Create data validation utility (`src/utils/dataValidation.ts`) to validate data structure and provide fallbacks for missing fields
+  - [ ] 1.9 Set up project structure with appropriate folder organization (components, utils, data, types, context, styles)
+  - [ ] 1.10 Configure build tools and ensure JSON files are properly included in build output
+  - [ ] 1.11 Write unit tests for data loader and validation utilities
+
+- [ ] 2.0 Company Selection Component and State Management
+  - [ ] 2.1 Create ComparisonContext (`src/context/ComparisonContext.tsx`) to manage global state (selected companies, view mode, search query)
+  - [ ] 2.2 Implement state management for selected companies (array of 2-3 company IDs, min 2 required)
+  - [ ] 2.3 Create CompanyCard component (`src/components/CompanySelection/CompanyCard.tsx`) to display individual company with logo, name, and selection state
+  - [ ] 2.4 Create CompanySelection component (`src/components/CompanySelection/CompanySelection.tsx`) to render all available companies
+  - [ ] 2.5 Implement company selection logic (toggle selection, enforce min 2, max 3 companies)
+  - [ ] 2.6 Add visual feedback for selected vs unselected companies (highlighting, borders, checkmarks)
+  - [ ] 2.7 Create and implement "Compare" button that validates selection (min 2 companies) and triggers comparison view
+  - [ ] 2.8 Handle missing company data gracefully (show "Data unavailable" for missing fields like logo, pricing)
+  - [ ] 2.9 Add company information display (total biomarkers count, pricing, collection method, turnaround time) in company cards
+  - [ ] 2.10 Write unit tests for company selection components and state management
+
+- [ ] 3.0 Biomarker Comparison Views (Category Breakdown, Table, Venn Diagram)
+  - [ ] 3.1 Create ViewToggle component (`src/components/ComparisonViews/ViewToggle.tsx`) for switching between three view modes (Category Breakdown, Table, Venn Diagram)
+  - [ ] 3.2 Create ComparisonViewContainer component (`src/components/ComparisonViews/ComparisonViewContainer.tsx`) to manage view state and render appropriate view
+  - [ ] 3.3 Implement CategoryBreakdownView component (`src/components/ComparisonViews/CategoryBreakdownView.tsx`):
+    - [ ] 3.3.1 Create accordion-style expandable categories
+    - [ ] 3.3.2 Display category name, icon, and summary stats ("X of Y companies test this category")
+    - [ ] 3.3.3 Render biomarkers within each category with company indicators (checkmarks for companies that test it)
+    - [ ] 3.3.4 Implement category expansion/collapse functionality
+    - [ ] 3.3.5 Make categories sticky/visible while scrolling
+    - [ ] 3.3.6 Handle empty categories gracefully
+  - [ ] 3.4 Implement TableView component (`src/components/ComparisonViews/TableView.tsx`):
+    - [ ] 3.4.1 Create side-by-side table with columns for each selected company
+    - [ ] 3.4.2 Organize rows by health category (expandable/collapsible)
+    - [ ] 3.4.3 Display checkmarks/indicators for each biomarker showing which companies test it
+    - [ ] 3.4.4 Highlight unique biomarkers (only offered by one company)
+    - [ ] 3.4.5 Display category summary stats (e.g., "Function Health: 18/25 Heart Health tests")
+    - [ ] 3.4.6 Make responsive for mobile (stack companies vertically)
+  - [ ] 3.5 Implement VennDiagramView component (`src/components/ComparisonViews/VennDiagramView.tsx`):
+    - [ ] 3.5.1 Install or implement Venn diagram visualization library (or custom SVG-based solution)
+    - [ ] 3.5.2 Calculate overlapping and unique biomarkers between companies
+    - [ ] 3.5.3 Display total count of tests per company
+    - [ ] 3.5.4 Display count of overlapping tests between companies
+    - [ ] 3.5.5 Display count of unique tests per company
+    - [ ] 3.5.6 Make regions clickable to show which specific biomarkers are in each section
+    - [ ] 3.5.7 Handle edge cases (no overlapping tests, only 2 companies selected)
+    - [ ] 3.5.8 Simplify visualization for mobile devices
+  - [ ] 3.6 Create reusable BiomarkerRow component (`src/components/Biomarker/BiomarkerRow.tsx`) to display biomarker with company indicators
+  - [ ] 3.7 Create CategorySection component (`src/components/Biomarker/CategorySection.tsx`) for category headers and summary stats
+  - [ ] 3.8 Implement color coding system for health categories (each category has distinct color)
+  - [ ] 3.9 Ensure all three views handle missing biomarker data gracefully (show "N/A" or "Data unavailable")
+  - [ ] 3.10 Write unit tests for all comparison view components
+
+- [ ] 4.0 Search Functionality with Fuzzy Matching
+  - [ ] 4.1 Create SearchBar component (`src/components/Search/SearchBar.tsx`) with input field and clear button
+  - [ ] 4.2 Integrate fuzzy matching library (e.g., fuse.js) or implement custom fuzzy matching utility (`src/utils/searchUtils.ts`)
+  - [ ] 4.3 Implement real-time search filtering (update results as user types with < 100ms latency)
+  - [ ] 4.4 Configure fuzzy matching to support:
+    - [ ] 4.4.1 Partial word matching (e.g., "vit D" matches "Vitamin D")
+    - [ ] 4.4.2 Common abbreviations (e.g., "hba1c" matches "HbA1c")
+    - [ ] 4.4.3 Case-insensitive matching
+    - [ ] 4.4.4 Variations and common misspellings
+  - [ ] 4.5 Implement search result highlighting across all comparison views
+  - [ ] 4.6 Implement auto-expand functionality for categories containing search matches
+  - [ ] 4.7 Add "No results found" message when search doesn't match any biomarkers
+  - [ ] 4.8 Handle special characters and edge cases in search input gracefully
+  - [ ] 4.9 Integrate search state with ComparisonContext
+  - [ ] 4.10 Ensure search works consistently across all three comparison views
+  - [ ] 4.11 Write unit tests for search functionality and fuzzy matching utilities
+
+- [ ] 5.0 Interactive Tooltip System for Biomarker Education
+  - [ ] 5.1 Create BiomarkerTooltip component (`src/components/Tooltip/BiomarkerTooltip.tsx`) for displaying tooltip content
+  - [ ] 5.2 Implement tooltip positioning logic to prevent obscuring other biomarkers
+  - [ ] 5.3 Create tiered information disclosure:
+    - [ ] 5.3.1 Brief 1-2 sentence explanation on hover (desktop) or tap (mobile)
+    - [ ] 5.3.2 Expanded information modal/panel on "Learn More" click/tap including:
+      - Detailed description of what the test measures
+      - Why it's important for health
+      - Normal/optimal ranges (if applicable)
+      - What abnormal results might indicate
+      - Related health conditions
+  - [ ] 5.4 Add info icon indicators next to each biomarker name to show interactivity
+  - [ ] 5.5 Implement mobile touch handling (tap to open tooltip, tap outside to close)
+  - [ ] 5.6 Handle missing tooltip content gracefully (show "Information coming soon" fallback)
+  - [ ] 5.7 Ensure tooltips are consistent across all three comparison views
+  - [ ] 5.8 Add medical disclaimer text: "This is educational information only, not medical advice"
+  - [ ] 5.9 Integrate tooltip data from biomarker JSON structure (shortDescription, fullDescription fields)
+  - [ ] 5.10 Write unit tests for tooltip component and interactions
+
+- [ ] 6.0 Error Handling, Edge Cases, and Data Validation
+  - [ ] 6.1 Implement error handling utilities (`src/utils/errorHandling.ts`) for graceful degradation
+  - [ ] 6.2 Add validation for company selection (enforce min 2, max 3 companies selected)
+  - [ ] 6.3 Handle missing or incomplete scraped data:
+    - [ ] 6.3.1 Display "Data unavailable" or "N/A" for missing fields (pricing, logo, turnaround time)
+    - [ ] 6.3.2 Prevent application errors from incomplete data structures
+    - [ ] 6.3.3 Show appropriate fallback messages instead of blank spaces
+  - [ ] 6.4 Implement network error handling for data loading (show error message, retry option)
+  - [ ] 6.5 Handle empty search results with user-friendly messaging
+  - [ ] 6.6 Handle edge cases:
+    - [ ] 6.6.1 Companies with no overlapping biomarkers (Venn diagram)
+    - [ ] 6.6.2 Categories with no biomarkers
+    - [ ] 6.6.3 Missing tooltip content
+    - [ ] 6.6.4 Broken or missing website URLs
+  - [ ] 6.7 Add loading states for data fetching
+  - [ ] 6.8 Implement error boundaries for React component error handling
+  - [ ] 6.9 Write unit tests for error handling utilities and edge cases
+
+- [ ] 7.0 Styling, Responsive Design, and UI Polish
+  - [ ] 7.1 Create theme configuration (`src/styles/theme.ts`) with color palette for health categories
+  - [ ] 7.2 Set up global CSS styles (`src/styles/globals.css`) with Tailwind imports and custom styles
+  - [ ] 7.3 Implement desktop-first design with modern, consumer-friendly aesthetic:
+    - [ ] 7.3.1 Colorful but not overwhelming color scheme
+    - [ ] 7.3.2 Approachable and friendly visual style (not clinical/sterile)
+    - [ ] 7.3.3 Clear visual hierarchy with generous white space
+    - [ ] 7.3.4 Vibrant accent colors for categories and interactive elements
+  - [ ] 7.4 Style company selection cards with hover and selected states
+  - [ ] 7.5 Style comparison views with consistent visual indicators:
+    - [ ] 7.5.1 Checkmark styles for "company offers this test"
+    - [ ] 7.5.2 Empty/absent indicators for "company doesn't offer this test"
+    - [ ] 7.5.3 Highlight styles for "unique to this company" biomarkers
+  - [ ] 7.6 Style search bar with clear visual feedback and animations
+  - [ ] 7.7 Style tooltips with professional appearance and smooth animations
+  - [ ] 7.8 Implement responsive design for mobile devices:
+    - [ ] 7.8.1 Stack companies vertically in table view
+    - [ ] 7.8.2 Simplify Venn diagram for mobile (consider alternative visualization)
+    - [ ] 7.8.3 Ensure touch-friendly tap targets (minimum 44x44px)
+    - [ ] 7.8.4 Optimize typography for mobile readability
+  - [ ] 7.9 Create Layout components (Header, Footer) for consistent page structure
+  - [ ] 7.10 Implement smooth animations for expanding/collapsing categories
+  - [ ] 7.11 Ensure accessibility:
+    - [ ] 7.11.1 Color contrast meets WCAG standards
+    - [ ] 7.11.2 Keyboard navigation support
+    - [ ] 7.11.3 Screen reader friendly markup
+    - [ ] 7.11.4 Focus states for interactive elements
+  - [ ] 7.12 Optimize performance:
+    - [ ] 7.12.1 Ensure page load time < 2 seconds
+    - [ ] 7.12.2 Optimize rendering for 100+ biomarkers without lag
+    - [ ] 7.12.3 Implement lazy loading where appropriate
+  - [ ] 7.13 Cross-browser testing and compatibility fixes (Chrome, Firefox, Safari, Edge)
+  - [ ] 7.14 Final UI polish: spacing, alignment, visual consistency across all components
