@@ -37,11 +37,11 @@ export function CompanyCard({ company, onClick }: CompanyCardProps) {
       onClick={handleClick}
       className={`
         relative w-full max-w-sm p-6 rounded-lg border-2 transition-all duration-200
-        text-left focus-ring
+        text-left focus-ring backdrop-blur-sm
         ${
           isSelected
-            ? 'border-blue-500 bg-blue-50 shadow-md hover:bg-blue-100'
-            : 'border-gray-200 bg-white hover:border-gray-300 hover:shadow-sm'
+            ? 'border-purple-500 bg-purple-500/20 shadow-lg shadow-purple-500/50 hover:bg-purple-500/30'
+            : 'border-purple-400/30 bg-black/20 hover:border-purple-400/50 hover:shadow-md hover:shadow-purple-500/30'
         }
       `}
       aria-pressed={isSelected}
@@ -83,10 +83,10 @@ export function CompanyCard({ company, onClick }: CompanyCardProps) {
       </div>
 
       {/* Company Name */}
-      <h3 className="text-xl font-semibold text-gray-900 mb-2">{companyInfo.name}</h3>
+      <h3 className="text-xl font-semibold text-white mb-2">{companyInfo.name}</h3>
 
       {/* Company Information */}
-      <div className="space-y-2 text-sm text-gray-600">
+      <div className="space-y-2 text-sm text-gray-300">
         {/* Total Biomarkers */}
         <div className="flex items-center gap-2">
           <svg
@@ -156,8 +156,8 @@ export function CompanyCard({ company, onClick }: CompanyCardProps) {
 
       {/* Selected Badge */}
       {isSelected && (
-        <div className="mt-4 pt-4 border-t border-blue-200">
-          <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-blue-100 text-blue-800">
+        <div className="mt-4 pt-4 border-t border-purple-400/20">
+          <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-purple-500/30 text-white">
             Selected for comparison
           </span>
         </div>
@@ -165,7 +165,7 @@ export function CompanyCard({ company, onClick }: CompanyCardProps) {
 
       {/* Website Link */}
       {company.website && validateUrl(company.website) && (
-        <div className="mt-4 pt-4 border-t border-gray-200">
+        <div className="mt-4 pt-4 border-t border-purple-400/20">
           <a
             href={validateUrl(company.website) || undefined}
             target="_blank"
@@ -173,7 +173,7 @@ export function CompanyCard({ company, onClick }: CompanyCardProps) {
             onClick={(e) => {
               e.stopPropagation(); // Prevent card selection when clicking link
             }}
-            className="inline-flex items-center gap-2 text-sm text-blue-600 hover:text-blue-700 font-medium"
+            className="inline-flex items-center gap-2 text-sm text-white hover:text-gray-200 font-medium"
           >
             <svg
               className="w-4 h-4"

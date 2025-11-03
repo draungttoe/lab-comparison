@@ -38,9 +38,10 @@ export function SearchBar() {
           placeholder="Search biomarkers (e.g., 'HbA1c', 'vitamin D', 'LDL')..."
           className="
             w-full pl-10 pr-10 py-3
-            border border-gray-300 rounded-lg
-            focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent
-            text-gray-900 placeholder-gray-400
+            border border-purple-400/30 rounded-lg
+            bg-black/20 backdrop-blur-sm
+            focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-purple-500/50
+            text-white placeholder-gray-400
             transition-all duration-200
           "
           aria-label="Search biomarkers"
@@ -71,7 +72,7 @@ export function SearchBar() {
 
       {/* Search hint */}
       {searchQuery.length === 0 && (
-        <p className="mt-2 text-xs text-gray-500">
+        <p className="mt-2 text-xs text-gray-400">
           Try searching for biomarker names, abbreviations, or categories
         </p>
       )}

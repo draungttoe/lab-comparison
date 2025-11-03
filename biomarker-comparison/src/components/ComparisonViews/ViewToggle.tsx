@@ -27,8 +27,8 @@ export function ViewToggle() {
   const { viewMode, setViewMode } = useComparison();
 
   return (
-    <div className="flex flex-wrap gap-2 p-4 bg-white rounded-lg shadow-sm border border-gray-200">
-      <span className="text-sm font-medium text-gray-700 self-center mr-2">
+    <div className="flex flex-wrap gap-2 p-4 bg-black/20 backdrop-blur-sm rounded-lg shadow-lg border border-purple-500/30">
+      <span className="text-sm font-medium text-gray-300 self-center mr-2">
         View:
       </span>
       {viewModes.map((mode) => (
@@ -41,8 +41,8 @@ export function ViewToggle() {
             focus-ring min-h-[44px] min-w-[120px] md:min-w-auto
             ${
               viewMode === mode.id
-                ? 'bg-blue-600 text-white shadow-md hover:bg-blue-700'
-                : 'bg-gray-100 text-gray-700 hover:bg-gray-200 active:bg-gray-300'
+                ? 'bg-purple-600 text-white shadow-lg shadow-purple-500/50 hover:bg-purple-700'
+                : 'bg-black/30 text-gray-300 hover:bg-black/40 active:bg-black/50 border border-purple-400/20'
             }
           `}
           aria-pressed={viewMode === mode.id}

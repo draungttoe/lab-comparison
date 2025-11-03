@@ -50,11 +50,11 @@ export function CompanySelection({ onCompare }: CompanySelectionProps) {
 
   return (
     <div className="w-full">
-      <div className="mb-6">
-        <h2 className="text-2xl font-bold text-gray-900 mb-2">
+      <div className="mb-6 text-center">
+        <h2 className="text-2xl font-bold text-white mb-2">
           Select Companies to Compare
         </h2>
-        <p className="text-gray-600">
+        <p className="text-gray-300">
           Choose 2-3 companies to compare their biomarker test panels side by side.
         </p>
       </div>
@@ -66,19 +66,19 @@ export function CompanySelection({ onCompare }: CompanySelectionProps) {
       </div>
 
       {/* Compare Button and Selection Status */}
-      <div className="mt-8 p-6 bg-gray-50 rounded-lg border border-gray-200">
+      <div className="mt-8 p-6 bg-black/20 backdrop-blur-sm rounded-lg border border-purple-500/30">
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex-1">
-            <p className="text-sm font-medium text-gray-700 mb-1">
+            <p className="text-sm font-medium text-gray-300 mb-1">
               Selection Status
             </p>
             {isValid ? (
-              <p className="text-sm text-green-600">
+              <p className="text-sm text-gray-300">
                 ✓ {selectedCount} {selectedCount === 1 ? 'company' : 'companies'}{' '}
                 selected. Ready to compare!
               </p>
             ) : (
-              <p className="text-sm text-amber-600">
+              <p className="text-sm text-amber-400">
                 {errorMessage ||
                   `Please select ${2 - selectedCount} more ${2 - selectedCount === 1 ? 'company' : 'companies'}`}
               </p>
@@ -94,8 +94,8 @@ export function CompanySelection({ onCompare }: CompanySelectionProps) {
               transition-all duration-200 focus-ring
               ${
                 isValid
-                  ? 'bg-blue-600 hover:bg-blue-700 shadow-md hover:shadow-lg'
-                  : 'bg-gray-300 cursor-not-allowed'
+                  ? 'bg-purple-600 hover:bg-purple-700 shadow-lg shadow-purple-500/50 hover:shadow-purple-500/70'
+                  : 'bg-gray-700 cursor-not-allowed opacity-50'
               }
             `}
             aria-disabled={!isValid}
